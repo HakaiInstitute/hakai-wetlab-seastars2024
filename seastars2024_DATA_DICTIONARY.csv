@@ -1,0 +1,44 @@
+Data Sheet Name,Variable,Units,Category,Description
+seastars2024_sn_final,date_time,YYYY-MM-DD HH:MM,date,Date and time (PST)
+seastars2024_sn_final,tank,NA,categorical,Unique tank identification (ID) number
+seastars2024_sn_final,treat,NA,categorical,"Corresponds to the temperature treatment - 'Low' (15°C), 'Mid' (20°C),  'High' (25°C)"
+seastars2024_sn_final,temp,°C,numerical,Measured by Walchem temperature probes every minute and recorded as an average every five minutes
+seastars2024_bol_final,Sample identification ,NA,categorical,This larger column encompasses four columns relating to identifying the discrete water sample taken from the tank (see further descriptions below)
+seastars2024_bol_final,Data collected at mesocosm during discrete sample collection,NA,"date, numerical",This larger column encompasses five columns relating to data that was collected from the tank at the time the discrete sample was taken (see further descriptions below)
+seastars2024_bol_final,Burke-o-Lator Analysis ,NA,numerical,This larger column encompasses five columns relating to data collected during burke-o-lator analysis at the analysis temperature (see further descriptions below)
+seastars2024_bol_final,Finalized processed data from BoL analysis at sample in situ temperature and computed additional parameters,NA,numerical,"This larger column encompasses seven columns relating to the burke-o-lator processed data at in situ temperatures (i.e., tank temperatures)"
+seastars2024_bol_final,Timepoint,NA,categorical,Refers to the sequence of sampling events throughout the course of the experiment 
+seastars2024_bol_final,Temp Treatment,NA,categorical,"Corresponds to the temperature treatment - 'Low' (15°C), 'Mid' (20°C),  'High' (25°C)"
+seastars2024_bol_final,Tank ID,NA,categorical,Permanent tank numbers in the Marna Wet Lab
+seastars2024_bol_final,Sample ID,NA,categorical,Unique number assigned to each bottle sample taken from a tank
+seastars2024_bol_final,Date of Collection,YYYY-MM-DD,date,Date sampling occurred
+seastars2024_bol_final,Time,HH:MM,time,24 hr time in PST when sampling occurred
+seastars2024_bol_final,Tank Temp (Walchem),°C,numerical,Temerature in the tank measured by Walchem temperature probes at the time of sampling
+seastars2024_bol_final,Tank pH (DuraFET),NBS scale,numerical,pH in the tank measured by Honeywell Durafet pH probes at the time of sampling.Tanks with 'NA' refer to tanks that did not have pH probes on at the time of experiment.
+seastars2024_bol_final,Air Flow (L/min),litre per minute,numerical ,Litre per minute of air entering each tank
+seastars2024_bol_final,Date of Analysis ,YYYY-MM-DD,date,Date analysis occurred 
+seastars2024_bol_final,Sample Sal (YSI),NA,numerical,Salinity measured using a YSI during sample analysis
+seastars2024_bol_final,Analysis T,°C,numerical ,Temperature of the sample while being analyzed with the Burke-o-Lator
+seastars2024_bol_final,pCO2@analysis T,µatm,numerical ,The partial pressure of carbon dioxide measured during analysis with the Burke-o-Lator 
+seastars2024_bol_final,Adj. TCO2,µmol/kg,numerical ,Total carbon dioxide measured during analysis with the Burke-o-Lator adjusted for headspace in sampling container
+seastars2024_bol_final,TCO2 (µmol/kg),µmol/kg,numerical ,Total carbon dioxide measured during analysis with the Burke-o-Lator and then corrected with Certified Reference Materials (CRMs)*
+seastars2024_bol_final,TA (µmol/kg),µmol/kg,numerical ,"Total alkalinity calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,pCO2 (µatm) ,µatm,numerical ,"Partial pressure of carbon dioxide in the sample at in-situ temperatures calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,pH (total) ,total scale,numerical ,"pH in total scale calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,pH (NBS),NBS scale,numerical,"pH in NBS scale calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,Omega_arag,NA,numerical ,"Aragonite saturation calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,Omega_ca,NA,numerical ,"Calcite saturation calculated using the 'seacarb' package* in R and inputs of temperature, salinity, pCO2 and TCO2 measured during Burke-o-Lator analysis"
+seastars2024_bol_final,Notes,NA,character,Any notes from processing that may impact sample data
+,,,,
+*Burke-o-Lator data processing information,,,,
+Reference Material validation and calculated uncertainty,"TCO2 validated using CRM from A. Dickson (Scripps Institution of Oceanography), pCO2 measurements validated with certified gas standards. Analytical uncertainly values of equal or less than 1% for both TCO2 and pCO2 (Evans et al., 2019 and 2022)",,,
+Constants used,"Set of constants: K1, K2 from Lueker et al., 2000",,,
+,"Ksp (calcite), Ksp (aragonite): Mucci, 1983",,,
+,"KHSO4: Dickson, 1990",,,
+,"KHF: Perez and Fraga, 1987",,,
+,pH Scale: Total Scale (mol/kg-SW),,,
+,[B]t Value: Uppstrom 1974,,,
+,Temp and Salinity: EOS-80,,,
+R package 'seacarb' reference,"Gattuso J, Epitalon J, Lavigne H, Orr J (2021). _seacarb: Seawater Carbonate Chemistry_. R package version 3.3.2",,,
+Additional notes/Samples Removed from Dataset and reason for removal:,,,,
+- no samples removed,,,,
